@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- 
+    Author: Aidan Swisher
+    File: services.html (Tablet Styles)
+    Section: 11731
+    Lesson: 10
+    Breakpoint: This stylesheet is applied for screen widths between 601px and 1024px.
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services - Tablet</title>
+  <link rel="stylesheet" href="css/tablet_style.css">
+</head>
+<body>
+  <div id="wrapper">
+
+    <header>
+      <h1>Computer Systems Inc.</h1>
+      <nav>
+        <!-- Tablet nav: links stacked vertically for clarity -->
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="schedule.html">Book an Appointment</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Service cards stacked 2 across for tablet -->
+      <div class="card">
+        <img src="images/computer.png" alt="Computer Diagnostic & Repair">
+        <h2>Computer Diagnostic & Repair</h2>
+        <p>We can evaluate your PCs to provide: physical cleaning, malware and antivirus solutions, hard drive replacement, and data recovery.</p>
+      </div>
+
+      <div class="card">
+        <img src="images/presentation.png" alt="Business Consultation">
+        <h2>Business Consultation</h2>
+        <p>We will work with you to find custom solutions for your office set-up design including network, servers, phones and internet solutions.</p>
+      </div>
+
+      <div class="card">
+        <img src="images/cloud-data.png" alt="Secure Cloud Backup">
+        <h2>Secure Cloud Backup</h2>
+        <p>We take care of cloud backup solutions for our customers, including free support, and built-in spam and virus scan filters.</p>
+      </div>
+    </main>
+
+    <footer>
+      <!-- Tablet footer has unique background color -->
+      <p>&copy; 2025 Computer Systems Inc. | MEID: 2122021</p>
+    </footer>
+
+  </div>
+</body>
+</html>
